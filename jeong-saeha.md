@@ -24,11 +24,11 @@ Stephen’s illness narrative in *The Theory of Everything* moves away from a re
 
 <img src="./jeong-saeha.png" alt="ALS와 음악, 질병을 안고 살아가는 경험을 상징적으로 표현한 이미지." style="width:75%;" />
 
-## 나의 장례식 음악
+## 나의 장례식 음악 `Week 14`
 
 내 장례식에서는 임재범의 [「이 밤이 지나면」](https://youtu.be/FS1qGVFaRIA?si=ZmEykCVTsXotdBNo)이 연주되었으면 한다. 경쾌하고 밝은 멜로디와 달리 이별의 아쉬움을 담은 애틋한 가사가 어우러져 묘하게 낭만적인 분위기를 자아내는 곡이다. 무겁고 침울한 분위기 대신, 이 밝은 노래가 울려 퍼지는 가운데 모두가 너무 슬퍼하지 않고 웃으며 나를 기억해 주길 바라는 마음으로 골랐다. 사랑하는 가족과 친구들, 그리고 그동안 내 곁을 지켜준 소중한 사람들에게 이 낭만적인 선율을 마지막 인사로 들려주고 싶다.
 
-## My Funeral Music
+## My Funeral Music `Week 14`
 
 At my funeral, I would like [“When This Night Passes” (이 밤이 지나면)](https://youtu.be/FS1qGVFaRIA?si=ZmEykCVTsXotdBNo) by Yim Jae-beom to be played. Despite its bittersweet lyrics of parting, the song carries an upbeat, bright melody that creates a uniquely romantic atmosphere. I chose this track because I want everyone at my funeral to smile and remember me warmly through its cheerful rhythm rather than being overwhelmed by sorrow. I hope to share this romantic farewell song with my beloved family, friends, and everyone who has been part of my life.
 
